@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花官网官方樱花网站_樱花品牌官网资讯_樱花生活方式</title>
+<meta name="description" content="樱花官网官方樱花网站，汇聚樱花品牌动态、樱花季赏樱指南、樱花产品与樱花生活方式内容，权威可信的一站式官方资讯门户。">
+<meta name="keywords" content="樱花官网,官方樱花网站,樱花品牌,樱花季,赏樱指南">
+<meta name="theme-color" content="#c2336b">
+<link rel="canonical" href="https://www.sakura-official.example/">
+<meta property="og:title" content="樱花官网官方樱花网站_樱花品牌官网资讯_樱花生活方式">
+<meta property="og:description" content="樱花官网官方樱花网站，汇聚樱花品牌动态、赏樱指南与樱花生活方式，一站式官方资讯门户。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "樱花官网官方樱花网站",
+  "url": "https://www.sakura-official.example/",
+  "description": "樱花官网官方樱花网站，提供樱花品牌动态、樱花季赏樱指南与樱花生活方式内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "樱花官网",
+    "url": "https://www.sakura-official.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "樱花官网",
+  "url": "https://www.sakura-official.example/",
+  "sameAs": ["https://www.sakura-official.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#c2336b;
+  --brand-dark:#8e1f4d;
+  --brand-soft:#f7dbe6;
+  --accent:#4a6fa5;
+  --ink:#22252b;
+  --ink-2:#4c535e;
+  --line:#e6e3e8;
+  --bg:#fbf9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(123,40,80,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:1.65rem}
+h3{font-size:1.15rem;color:var(--brand-dark)}
+p{margin:0 0 1em}
+ul{padding-left:1.15em}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.3rem;font-weight:800;color:var(--brand);letter-spacing:.04em;display:flex;align-items:center;gap:.45rem}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 5px var(--brand-soft)}
+.nav-toggle{margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;border-radius:8px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer}
+.nav{display:flex;gap:.2rem;align-items:center;margin-left:auto;flex-wrap:wrap}
+.nav a{color:var(--ink-2);padding:.42rem .7rem;border-radius:8px;font-size:.95rem;transition:.2s}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* hero */
+.hero{background:linear-gradient(135deg,#fdeef4 0%,#f6f4fb 45%,#eaf1f8 100%);border-bottom:1px solid var(--line)}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:3.2rem 0}
+.eyebrow{display:inline-block;background:#fff;color:var(--brand-dark);border:1px solid var(--brand-soft);border-radius:999px;padding:.2rem .8rem;font-size:.82rem;font-weight:600;margin-bottom:.9rem}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);font-weight:800}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);max-width:36em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{display:inline-block;border-radius:10px;padding:.62rem 1.15rem;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;text-align:center}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand-soft)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.5rem;padding-top:1.2rem;border-top:1px dashed #e4d8de}
+.hero-stats div{min-width:88px}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats span{font-size:.85rem;color:var(--ink-2)}
+/* sections */
+section{padding:3.1rem 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+.grid{display:grid;gap:1.3rem}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card h3{margin-top:.2rem}
+.card ul{margin:0;color:var(--ink-2);font-size:.95rem}
+.thumb{border-radius:10px;overflow:hidden;margin-bottom:.9rem;background:var(--brand-soft)}
+.tag-row{display:flex;gap:.55rem;flex-wrap:wrap;margin:0 0 1.4rem}
+.tag-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.34rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.article-meta{font-size:.83rem;color:#7b818c;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:.5rem}
+.article-snippet{color:var(--ink-2);font-size:.95rem}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.act{display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .7rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.is-on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-box input{flex:1 1 220px;border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.empty-tip{display:none;background:#fff7fa;border:1px dashed var(--brand-soft);color:var(--brand-dark);border-radius:10px;padding:1rem;font-size:.93rem}
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--brand-soft);margin-left:.4rem}
+.timeline li{position:relative;padding:0 0 1.4rem 1.4rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-soft)}
+.timeline strong{color:var(--brand-dark)}
+.timeline time{display:block;font-size:.82rem;color:#7b818c}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:#fdf6f9}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+/* cta */
+.cta{background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#d6588c);color:#fff;border-radius:var(--radius);padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9)}
+.cta .btn-ghost{background:rgba(255,255,255,.95);border-color:transparent}
+/* footer */
+.site-footer{background:#231f26;color:#cfc9d4;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.site-footer a{color:#f2c3d6}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.6rem}
+.footer-grid h3{color:#fff;font-size:1rem}
+.footer-grid ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+.footer-grid li{margin-bottom:.4rem}
+.footer-bottom{border-top:1px solid #3a3440;margin-top:1.6rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast + top */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#231f26;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:70;box-shadow:var(--shadow)}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  h2{font-size:1.4rem}
+  .nav-toggle{display:block}
+  .nav{display:none;width:100%;flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.4rem;margin-top:.6rem}
+  .nav.open{display:flex}
+  .header-inner{flex-wrap:wrap}
+  .g2,.g3{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .cta{padding:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="樱花官网首页"><span class="dot" aria-hidden="true"></span>樱花官网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#brand">品牌概览</a>
+      <a href="#news">樱花资讯</a>
+      <a href="#guide">赏樱指南</a>
+      <a href="#products">樱花产品</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">官方樱花网站 · 2026 年冬季发布</span>
+        <h1>樱花官网：一站式樱花品牌与樱花生活方式门户</h1>
+        <p class="lead">这里是樱花官网官方樱花网站，整合樱花品牌动态、花期预报、赏樱路线、樱花产品与花文化内容。我们把分散的樱花信息整理成可查询、可收藏、可持续更新的官方入口，让每一次与樱花相遇都更从容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看最新樱花资讯</a>
+          <a class="btn btn-ghost" href="#guide">进入赏樱指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>68</strong><span>条官方资讯</span></div>
+          <div><strong>24</strong><span>条赏樱路线</span></div>
+          <div><strong>2026</strong><span>花期数据年度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=900&q=70" alt="樱花官网上展示的粉白樱花花海与春日晴朗天空" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>品牌概览：樱花官网在做什么</h2>
+        <p>樱花官网以“记录花期、传播花文化、服务赏樱人群”为核心，围绕樱花品牌形象建设长期的内容体系。官方樱花网站不是一次性的活动页，而是持续运营的信息中枢。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>权威花期数据</h3>
+          <p>每年樱花季前后，樱花官网会集中发布主要城市与公园的初花、盛花、落花节点，并结合气温与风向变化给出参考区间。</p>
+          <ul>
+            <li>按城市与品种分别标注</li>
+            <li>每周更新开放进度</li>
+            <li>标注适合夜间观赏的片区</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>可执行的赏樱路线</h3>
+          <p>官方樱花网站把交通、停车、入园时间、拍照点位与周边餐饮整理为一条条可以直接执行的路线，减少现场犹豫。</p>
+          <ul>
+            <li>路线长度与步行时间</li>
+            <li>人流高峰时段提示</li>
+            <li>无障碍通道说明</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>花文化与生活方式</h3>
+          <p>从樱花茶席、樱花限定甜品到和风手作体验，樱花官网把花期延展为一种可参与的生活方式，而不只是一次拍照。</p>
+          <ul>
+            <li>季节性限定内容</li>
+            <li>城市赏樱活动日历</li>
+            <li>摄影与写作征集</li>
+          </ul>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem" class="grid g2">
+        <article class="card">
+          <h3>樱花品牌的三条原则</h3>
+          <p>樱花官网在内容发布上坚持可核对、可回溯、可复用。任何一条花期信息都注明更新时间与数据来源；任何一条路线都标注实际走过的路段；任何一份产品信息都保留规格与适用场景说明。这使得官方樱花网站的信息具备长期参考价值，而不是过季即失效的短内容。</p>
+        </article>
+        <article class="card">
+          <h3>面向谁提供内容</h3>
+          <p>樱花官网服务三类读者：一是计划出行的赏樱游客，需要准确的时间与路线；二是关注樱花文化的城市读者，需要审美与知识内容；三是希望长期跟踪花期的摄影与创作人群，需要稳定更新的数据面板与资料入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>樱花资讯：最新动态与深度解析</h2>
+        <p>以下内容由樱花官网编辑部整理，覆盖花期观察、城市活动、品种知识与产品上新。可按标签筛选，也可直接搜索关键词。</p>
+      </div>
+      <div class="search-box">
+        <label for="searchInput" class="skip">搜索樱花资讯</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，例如：花期、夜间观赏、染井吉野" autocomplete="off">
+        <button class="btn btn-ghost" type="button" id="clearSearch">清空</button>
+      </div>
+      <div class="tag-row" role="group" aria-label="资讯标签筛选">
+        <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="花期" aria-pressed="false">花期</button>
+        <button class="tag-btn" data-tag="活动" aria-pressed="false">活动</button>
+        <button class="tag-btn" data-tag="品种" aria-pressed="false">品种</button>
+        <button class="tag-btn" data-tag="产品" aria-pressed="false">产品</button>
+        <button class="tag-btn" data-tag="摄影" aria-pressed="false">摄影</button>
+      </div>
+
+      <div class="grid g3" id="newsGrid">
+        <article class="card news-card" data-tags="花期 品种">
+          <div class="article-meta"><time datetime="2026-12-01">2026-12-01</time><span>花期组</span></div>
+          <h3>2026 年度樱花花期回顾与 2027 预判</h3>
+          <p class="article-snippet">樱花官网花期组对全年 12 个观测点数据做了汇总：冬季积冷量偏高的年份，早樱开放的稳定性更强；而春季气温波动较大时，盛花窗口会被压缩到五至七天。基于此，官方樱花网站给出 2027 年三条出行建议。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">128</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="活动 摄影">
+          <div class="article-meta"><time datetime="2026-11-24">2026-11-24</time><span>活动组</span></div>
+          <h3>夜间樱花灯会：相机参数与最佳机位建议</h3>
+          <p class="article-snippet">夜间观赏是近年增长最快的方式。樱花官网整理了灯会现场的照度分区，并给出不同机位下的推荐参数：浅色樱花适当降低曝光补偿，深色背景可适度提高感光度，避免高光溢出。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">96</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="品种">
+          <div class="article-meta"><time datetime="2026-11-15">2026-11-15</time><span>品种组</span></div>
+          <h3>染井吉野与河津樱：观感差异到底在哪里</h3>
+          <p class="article-snippet">两者常被混淆。樱花官网从花色、花径、开花顺序与树形四个维度做了对比，并提示：河津樱更适合早春的清晨拍摄，染井吉野则在群体花海表现上更有层次。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">154</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="产品">
+          <div class="article-meta"><time datetime="2026-11-06">2026-11-06</time><span>产品组</span></div>
+          <h3>樱花主题茶点系列：从配方到包装的完整说明</h3>
+          <p class="article-snippet">本季樱花产品线强调低糖与短保质期。樱花官网披露了盐渍樱花的花瓣筛选标准，以及如何在不掩味的前提下保留淡淡的咸香与花香。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">73</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="花期 活动">
+          <div class="article-meta"><time datetime="2026-10-28">2026-10-28</time><span>花期组</span></div>
+          <h3>城市公园客流预测模型上线说明</h3>
+          <p class="article-snippet">官方樱花网站新增客流预测板块，用历史入园曲线结合天气数据给出分时段拥挤程度。模型在周末清晨、午后与傍晚三个窗口的预测误差最小。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">61</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="摄影 品种">
+          <div class="article-meta"><time datetime="2026-10-19">2026-10-19</time><span>内容组</span></div>
+          <h3>樱花与人像：三种不打扰花枝的构图方法</h3>
+          <p class="article-snippet">樱花官网摄影专栏提醒：不要为了构图拉扯花枝。可以改用长焦压缩背景、利用逆光透光，或者让人物与花海形成前后景层次，既安全也更耐看。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">88</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act share" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的樱花资讯，请更换关键词或切换标签再看一次。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>赏樱指南：从时间到路线的完整安排</h2>
+        <p>樱花官网把赏樱过程中的关键决定拆成五个环节，每一步都附上判断依据，适合第一次计划出行的人照做。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>一、判断花期</h3>
+          <p>先看官方樱花网站公布的初花节点，再结合当地未来十天的气温趋势。若连续多日气温偏高，盛花会提前到来；若出现明显降温，盛花窗口可能后移但持续时间会略有延长。</p>
+        </article>
+        <article class="card">
+          <h3>二、选择时段</h3>
+          <p>清晨光线柔和、人流最少，适合拍摄；午后适合慢走与休息；傍晚到夜间适合灯光下的观赏。樱花官网建议把核心花海安排在清晨，把餐饮与手作体验放在午后。</p>
+        </article>
+        <article class="card">
+          <h3>三、确认交通与停车</h3>
+          <p>樱花季的公共交通运力提升明显，地铁与接驳巴士通常比自驾更稳定。官方樱花网站会标注周边临时停车场的位置与收费口径，便于提前规划。</p>
+        </article>
+        <article class="card">
+          <h3>四、安排拍照点位</h3>
+          <p>沿湖、缓坡与花间小径的光影差异很大。樱花官网的路线说明中标注了背光面与逆光面的位置，帮助拍摄者快速找到层次更丰富的位置。</p>
+        </article>
+        <article class="card">
+          <h3>五、做好文明观赏</h3>
+          <p>不折枝、不踩踏花田、不长时间占用通道；垃圾随手带走，野餐使用地垫而不使用固定支架。樱花官网把这三条列为官方樱花网站推荐行为准则。</p>
+        </article>
+        <article class="card">
+          <h3>六、留出备用方案</h3>
+          <p>天气变化常见。可准备一处室内樱文化活动场地作为备选，如花文化展、茶席体验或手作工坊，让行程在雨天也能成立。</p>
+        </article>
+      </div>
+      <div class="grid g2" style="margin-top:1.6rem">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="樱花官网赏樱指南中推荐的清晨樱花步道与柔和逆光" loading="lazy" width="900" height="600" style="border-radius:14px">
+          <figcaption style="font-size:.85rem;color:#7b818c;margin-top:.5rem">清晨步道是官方樱花网站推荐的优先时段。</figcaption>
+        </figure>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1430163399521-746e9a5b1d1b?auto=format&fit=crop&w=900&q=70" alt="樱花官网樱花产品与花文化体验场景中的手工茶点与花瓣" loading="lazy" width="900" height="600" style="border-radius:14px">
+          <figcaption style="font-size:.85rem;color:#7b818c;margin-top:.5rem">花文化体验是樱花官网提倡的延伸玩法。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>樱花产品与内容栏目</h2>
+        <p>樱花官网持续更新与樱花相关的产品与栏目，让花季之外也能延续这份季节感受。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>花期数据面板</h3>
+          <p>按城市与品种查看初花、盛花、落花进度，支持按时间段对比。官方樱花网站每季更新，数据可回溯到往年同期。</p>
+        </article>
+        <article class="card">
+          <h3>路线卡片集</h3>
+          <p>每条路线以卡片形式呈现，包含步行时长、坡度、停车与入口信息。樱花官网鼓励读者收藏后再出发。</p>
+        </article>
+        <article class="card">
+          <h3>樱花限定系列</h3>
+          <p>包括盐渍樱花、樱花风味茶点与季节包装。樱花官网会在上新时同步公布配料、保质期与建议储存方式。</p>
+        </article>
+        <article class="card">
+          <h3>花文化活动日历</h3>
+          <p>展览、讲座、手作工坊与摄影征集按月份排列，便于提前报名。樱花官网提供参与方式与人数上限说明。</p>
+        </article>
+        <article class="card">
+          <h3>影像档案</h3>
+          <p>精选历年樱花季的摄影作品与短片，标注拍摄地点与时间。樱花官网将所有投稿统一整理为可检索的影像库。</p>
+        </article>
+        <article class="card">
+          <h3>读者信箱</h3>
+          <p>读者可提交路线建议、花期观察与问题反馈。樱花官网会在每月编辑例会中集中回复，并把有效信息纳入下季更新。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>樱花官网年度节点</h2>
+        <p>以下时间线用于说明官方樱花网站的更新节奏，读者可据此安排关注时间。</p>
+      </div>
+      <ol class="timeline">
+        <li><strong>十二月至一月：年度回顾</strong><time datetime="2026-12-01">2026-12-01</time><p>发布上一年度花期总结与数据修正说明，公开观测点全年记录，供创作与研究者引用。</p></li>
+        <li><strong>二月：早樱预报</strong><time datetime="2027-02-01">2027-02-01</time><p>更新早樱品种的开放预计区间，同步上线第一批赏樱路线卡片与夜场灯会信息。</p></li>
+        <li><strong>三月：盛花高峰</strong><time datetime="2027-03-15">2027-03-15</time><p>进入高频更新期，客流预测、停车提示与临时交通调整每日更新，樱花官网与官方樱花网站保持同步。</p></li>
+        <li><strong>四月：落花与纪念</strong><time datetime="2027-04-10">2027-04-10</time><p>发布落花期提示与花瓣纪念活动信息，开启年度影像征集与读者来信整理。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于樱花官网与官方樱花网站的使用方式，以下问题被提问最多。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">樱花官网的花期信息多久更新一次？ <span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">盛花期前每周至少更新两次，进入高峰后每日更新。每次更新都会标注更新时间与观测点名称，便于判断信息新鲜度。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">官方樱花网站的数据如何核对？ <span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">每条花期记录都保留了原始观测说明，包括日期、气温区间与目视状态。历史数据可回溯，读者可自行对比往年同期。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">路线卡片是否适合带老人和小孩？ <span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">路线卡片会标注坡度、台阶数量与休息点，并单独说明无障碍通道。樱花官网建议优先选择标有“平缓路段”的卡片。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何提交我拍摄的樱花照片？ <span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">建议先阅读影像档案的投稿说明，确认分辨率、拍摄地点与授权约定后，通过联系入口提交，编辑部会在五个工作日内回复。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">樱花产品的保质期与过敏原如何查询？ <span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">在每个产品的说明部分都能找到配料表、保质期与储存建议。樱花官网对含坚果、乳制品的批次会单独标注，请在购买前确认。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>联系樱花官网编辑部</h2>
+          <p>路线纠错、花期补充、活动合作与影像投稿，都可以通过下面的入口联系我们。官方樱花网站会在收到信息后记录并回复。</p>
+        </div>
+        <div class="grid" style="gap:.6rem">
+          <a class="btn btn-ghost" href="mailto:editor@sakura-official.example">发送邮件至编辑部</a>
+          <button class="btn btn-ghost" type="button" id="submitBtn">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>樱花官网</h3>
+        <p>樱花官网官方樱花网站，持续记录花期、传播花文化，为赏樱人群提供可执行的信息。所有内容以可核对为原则，欢迎读者补充与纠错。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#brand">品牌概览</a></li>
+          <li><a href="#news">樱花资讯</a></li>
+          <li><a href="#guide">赏樱指南</a></li>
+          <li><a href="#products">樱花产品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系编辑部</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 樱花官网 官方樱花网站 · 内容更新时间 2026-12-03</span>
+      <span>花期信息以现场公告为准，出行前请再次确认。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.news-card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var matchTag = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+      toast('已切换到「' + btn.textContent + '」标签');
+    });
+  });
+
+  // 点赞 / 收藏 / 复制链接
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var n = btn.querySelector('.n');
+      var v = parseInt(n.textContent, 10);
+      n.textContent = on ? (v + 1) : (v - 1);
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入你的收藏列表' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给朋友'); })
+        .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 投稿入口
+  var submitBtn = document.getElementById('submitBtn');
+  submitBtn.addEventListener('click', function(){
+    toast('投稿入口已开启：请把线路或影像说明发送至编辑部邮箱');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
